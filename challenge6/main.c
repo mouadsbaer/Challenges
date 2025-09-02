@@ -12,7 +12,7 @@ int main()
     scanf("%f", y);
     printf("choisissez un opérateur + , - , * , /");
     scanf("%c", &op);
-    switch(op){
+    switch('op'){
         case '+' : printf("%f + %f = %.2f", x,y,x+y);
             break;
         case '-' : printf("%f - %f = %.2f", x,y, x-y);

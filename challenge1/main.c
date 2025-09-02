@@ -28,10 +28,10 @@ int main()
    printf("veuillez saisir votre age :\n");
    scanf("%d", &age);
 
-   printf("votre nom est : %s", &nom);
-   printf("votre prenom est : %s", &prenom);
-   printf("votre email est : %s", &email);
-   printf("votre sexe est : %s", &sexe);
-   printf("votre age est : %d", &age);
+   printf("votre nom est : %s\n", nom);
+   printf("votre prenom est : %s\n", prenom);
+   printf("votre email est : %s\n", email);
+   printf("votre sexe est : %s\n", sexe);
+   printf("votre age est : %d\n", age);
     return 0;
 }

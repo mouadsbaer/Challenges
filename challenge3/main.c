@@ -3,8 +3,8 @@
 
 int main()
 {
-    double distance_k;
-    double distance_y;
+    float distance_k;
+    float distance_y;
 
     printf("veuillez saisir la distance en kilomètres :\n");
     scanf("%f", &distance_k);

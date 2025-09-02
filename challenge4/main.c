@@ -3,7 +3,7 @@
 
 int main()
 {
-    double vitesse_kh, vitesse_ms;
+    float vitesse_kh, vitesse_ms;
 
     printf("veuillez saisir la vitesse en kilometres/heures :\n");
     scanf("%f", &vitesse_kh);

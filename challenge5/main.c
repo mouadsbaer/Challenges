@@ -10,7 +10,7 @@ int main()
 
     if(t<0)
         printf("l'eau est glace");
-    else if(t>= && t<100)
+    else if(t>=0 && t<100)
         printf("l'eau est liquide");
     else
         printf("l'eau est vapeur");
